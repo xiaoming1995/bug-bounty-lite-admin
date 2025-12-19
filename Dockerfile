@@ -1,5 +1,8 @@
 FROM php:8.2-fpm-alpine
 
+# 👇 新增：将 Alpine 软件源替换为阿里云 (加速下载)
+RUN sed -i 's/dl-cdn.alpinelinux.org/mirrors.aliyun.com/g' /etc/apk/repositories
+
 # 1. 安装系统依赖 (包括 git，Composer 拉包需要)
 RUN apk add --no-cache \
     freetype-dev \
