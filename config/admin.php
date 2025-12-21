@@ -18,7 +18,7 @@ return [
 
     // 应用路由
     'route'          => [
-        'prefix'               => env('ADMIN_ROUTE_PREFIX', 'admin-api'),
+        'prefix'               => env('ADMIN_ROUTE_PREFIX', 'admin/admin-api'),
         'domain'               => env('ADMIN_DOMAIN'),
         'namespace'            => 'App\\Admin\\Controllers',
         'middleware'           => ['admin'],
