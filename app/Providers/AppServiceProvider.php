@@ -32,5 +32,8 @@ class AppServiceProvider extends ServiceProvider
 
         // 如果你的资源文件（js/css）也还是错的，可以把 scheme 也强制了
         // URL::forceScheme('http');
+
+        // 强制根 URL 为纯 IP，防止 Laravel 识别错乱
+        \URL::forceRootUrl('http://8.152.222.173');
     }
 }
